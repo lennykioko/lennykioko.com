@@ -67,6 +67,11 @@ const resourceSections = [
         title: "RYLA Kenya",
         url: "https://www.rylakenya.org/",
       },
+      {
+        image: "/moran.png",
+        title: "Moran Pharmacy",
+        url: "https://moranpharmacy.com/",
+      },
     ],
   },
 ];
